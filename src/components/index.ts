@@ -6,3 +6,6 @@ export * from './Header';
 export * from './InputField';
 export * from './ButtonGroup';
 
+// Compositions
+export * from '../compositions';
+
